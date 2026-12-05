@@ -1,0 +1,19 @@
+name: BanPlugin
+version: 1.0.0
+main: de.example.banplugin.BanPlugin
+api-version: "1.21"
+description: Einfaches /ban und /unban mit Dauer und Grund
+commands:
+  ban:
+    description: Bannt einen Spieler
+    usage: /ban <Spieler> <Grund> [Dauer]
+    permission: banplugin.ban
+  unban:
+    description: Entbannt einen Spieler
+    usage: /unban <Spieler>
+    permission: banplugin.unban
+permissions:
+  banplugin.ban:
+    default: op
+  banplugin.unban:
+    default: op

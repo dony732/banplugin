@@ -1,0 +1,52 @@
+# Gründe, die beim Tippen von /ban <Spieler> <Tab> vorgeschlagen werden.
+# Unterstriche werden im Ban-Grund zu Leerzeichen.
+reasons:
+  - Rassismus
+  - Hacking
+  - Fly_Hacks
+  - Combat_Cheats
+  - Griefing
+  - Beleidigung
+  - Spam
+  - Werbung
+  - Bugusing
+  - Unerlaubte_Mods
+
+# Zeitzone für die Anzeige von "Läuft ab"
+timezone: Europe/Berlin
+
+# Hier Discord-Link oder Kontakt für Einsprüche eintragen
+appeal: "Schreib uns auf Discord"
+
+# Weihnachts-Modus: Schnee, Feuerwerk, Glocken und Titel beim Bann (true/false)
+christmas: true
+
+# Weihnachts-Bildschirm (wird genutzt, wenn christmas: true)
+screen-christmas:
+  - "&c&l❄ &a&lUNARTIG-LISTE &c&l❄"
+  - "&c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m"
+  - "&fDer Weihnachtsmann hat dich gesehen!"
+  - ""
+  - "&7Grund: &f{reason}"
+  - "&7Dauer: &f{duration}"
+  - "&7Läuft ab: &f{expires}"
+  - "&7Gebannt von: &f{by}"
+  - ""
+  - "&c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m  &c&m  &a&m"
+  - "&7Einspruch: &e{appeal}"
+  - "&a☃ &fFrohe Weihnachten! &a☃"
+
+# Normaler Bildschirm (wird genutzt, wenn christmas: false)
+# Bildschirm, den der gebannte Spieler sieht (auch beim erneuten Joinen).
+# Farbcodes mit &. Platzhalter: {reason} {duration} {expires} {by} {appeal}
+screen:
+  - "&c&l⚠ DU WURDEST GEBANNT ⚠"
+  - "&8&m                                        "
+  - ""
+  - "&7Grund: &f{reason}"
+  - "&7Dauer: &f{duration}"
+  - "&7Läuft ab: &f{expires}"
+  - "&7Gebannt von: &f{by}"
+  - ""
+  - "&8&m                                        "
+  - "&7Einspruch: &e{appeal}"
