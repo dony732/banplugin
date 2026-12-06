@@ -230,7 +230,7 @@ public class BanPlugin extends JavaPlugin implements CommandExecutor, TabComplet
 
         if (cmd.getName().equalsIgnoreCase("unban")) {
             if (args.length == 1) {
-                for (BanEntry entry : banList.getBanEntries()) {
+                for (Object o : banList.getBanEntries()) {
                     String t = entry.getTarget();
                     if (t != null && t.toLowerCase().startsWith(prefix)) out.add(t);
                 }
